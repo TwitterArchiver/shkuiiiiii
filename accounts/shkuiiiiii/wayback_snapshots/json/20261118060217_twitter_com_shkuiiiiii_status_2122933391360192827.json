@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1569279849126297602",
+    "conversation_id": "2122933391360192827",
+    "created_at": "2026-11-18T06:02:17.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T07:02:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122933391360192827"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/arin0u0/status…",
+          "end": 31,
+          "expanded_url": "https://twitter.com/arin0u0/status/2122901568144224256",
+          "start": 8,
+          "url": "https://t.co/f2PKG1kXd9"
+        }
+      ]
+    },
+    "geo": {
+      "place_id": "204a435ce97d5de4"
+    },
+    "id": "2122933391360192827",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122901568144224256",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这波有点无聊了 https://t.co/f2PKG1kXd9"
+  },
+  "includes": {
+    "places": [
+      {
+        "country": "Taiwan",
+        "country_code": "TW",
+        "full_name": "Taiwan",
+        "geo": {
+          "bbox": [
+            118.1261605,
+            21.754958,
+            124.579142,
+            26.460533
+          ],
+          "properties": {},
+          "type": "Feature"
+        },
+        "id": "204a435ce97d5de4",
+        "name": "Taiwan",
+        "place_type": "country"
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1569279849126297602",
+        "conversation_id": "2122933391360192827",
+        "created_at": "2026-11-18T06:02:17.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T07:02:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122933391360192827"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/arin0u0/status…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/arin0u0/status/2122901568144224256",
+              "start": 8,
+              "url": "https://t.co/f2PKG1kXd9"
+            }
+          ]
+        },
+        "geo": {
+          "place_id": "204a435ce97d5de4"
+        },
+        "id": "2122933391360192827",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122901568144224256",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这波有点无聊了 https://t.co/f2PKG1kXd9"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2082007182527418369",
+        "conversation_id": "2122726064296198184",
+        "created_at": "2026-11-18T03:55:50.000Z",
+        "display_text_range": [
+          12,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T04:55:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122901568144224256"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1569279849126297602",
+              "start": 0,
+              "username": "shkuiiiiii"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122901568144224256",
+        "in_reply_to_user_id": "1569279849126297602",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 53,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122726064296198184",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@shkuiiiiii 你18岁了 我给你的生日礼物是妓女卖逼证 你可以拿着这个证书光明正大去卖逼了 做强做大 把你亲朋好友也拉进来 让你妈当老板 控制你们家所有的女的全去卖逼"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-12T11:01:11.000Z",
+        "description": "你好 我是小苟  然后贱人死开 我喜歡看碎碎念，喜歡的會回fo…❤️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuureikoinu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuureikoinu",
+                "start": 0,
+                "url": "https://t.co/x3tImtkrnU"
+              }
+            ]
+          }
+        },
+        "id": "1569279849126297602",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122933391360192827",
+        "name": "ヒガンバナ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1569279849126297602/1784762450",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077672933875703808/mSc_uFvl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 914,
+          "following_count": 86,
+          "like_count": 13726,
+          "listed_count": 3,
+          "media_count": 337,
+          "tweet_count": 2528
+        },
+        "url": "https://t.co/x3tImtkrnU",
+        "username": "shkuiiiiii",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-28T07:37:11.000Z",
+        "description": "我只是一个精神病人 你骂我我爱你 把爱传递给世界 爱人",
+        "id": "2082007182527418369",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122920661706494022",
+        "name": "arin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2082007182527418369/1785226659",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085689669451386882/sg5PIqti_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6,
+          "following_count": 4,
+          "like_count": 76,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 46
+        },
+        "url": "",
+        "username": "arin0u0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1569279849126297602",
+    "conversation_id": "2123669519692337611",
+    "created_at": "2026-11-20T17:41:25.000Z",
+    "display_text_range": [
+      10,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T18:41:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123834111588438224"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2123532175891161088",
+          "start": 0,
+          "username": "Mevis234"
+        }
+      ]
+    },
+    "geo": {
+      "place_id": "01a20da949498784"
+    },
+    "id": "2123834111588438224",
+    "in_reply_to_user_id": "2123532175891161088",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123824616783425908",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Mevis234 牛逼"
+  },
+  "includes": {
+    "places": [
+      {
+        "country": "People's Republic of China",
+        "country_code": "CN",
+        "full_name": "Shanghai, People's Republic of China",
+        "geo": {
+          "bbox": [
+            120.858322,
+            30.69094,
+            121.9733,
+            31.86889
+          ],
+          "properties": {},
+          "type": "Feature"
+        },
+        "id": "01a20da949498784",
+        "name": "Shanghai",
+        "place_type": "admin"
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1569279849126297602",
+        "conversation_id": "2123669519692337611",
+        "created_at": "2026-11-20T17:41:25.000Z",
+        "display_text_range": [
+          10,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T18:41:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123834111588438224"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2123532175891161088",
+              "start": 0,
+              "username": "Mevis234"
+            }
+          ]
+        },
+        "geo": {
+          "place_id": "01a20da949498784"
+        },
+        "id": "2123834111588438224",
+        "in_reply_to_user_id": "2123532175891161088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123824616783425908",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Mevis234 牛逼"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2123532175891161088",
+        "conversation_id": "2123669519692337611",
+        "created_at": "2026-11-20T17:03:42.000Z",
+        "display_text_range": [
+          12,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T18:03:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123824616783425908"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1569279849126297602",
+              "start": 0,
+              "username": "shkuiiiiii"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123824616783425908",
+        "in_reply_to_user_id": "1569279849126297602",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123669519692337611",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@shkuiiiiii 一巴掌呼你那个逼脸上🤣"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-12T11:01:11.000Z",
+        "description": "你好 我是苟子  贱人死开",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuureikoinu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuureikoinu",
+                "start": 0,
+                "url": "https://t.co/x3tImtkrnU"
+              }
+            ]
+          }
+        },
+        "id": "1569279849126297602",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123834111588438224",
+        "name": "ヒガンバナ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1569279849126297602/1784762450",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077672933875703808/mSc_uFvl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 965,
+          "following_count": 87,
+          "like_count": 13822,
+          "listed_count": 3,
+          "media_count": 340,
+          "tweet_count": 2549
+        },
+        "url": "https://t.co/x3tImtkrnU",
+        "username": "shkuiiiiii",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-19T21:45:13.000Z",
+        "description": "",
+        "id": "2123532175891161088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123829694378504695",
+        "name": "Mevis",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123641669086322688/gEoBF6nx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 0,
+          "like_count": 13,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 46
+        },
+        "url": "",
+        "username": "Mevis234",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

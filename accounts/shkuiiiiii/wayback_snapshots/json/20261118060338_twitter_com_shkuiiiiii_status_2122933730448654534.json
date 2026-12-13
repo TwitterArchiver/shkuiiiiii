@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1569279849126297602",
+    "conversation_id": "2122933730448654534",
+    "created_at": "2026-11-18T06:03:38.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T07:03:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122933730448654534"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/shkuiiiiii/sta…",
+          "end": 75,
+          "expanded_url": "https://twitter.com/shkuiiiiii/status/2122726064296198184",
+          "start": 52,
+          "url": "https://t.co/BlCtkKe0gn"
+        }
+      ]
+    },
+    "geo": {
+      "place_id": "204a435ce97d5de4"
+    },
+    "id": "2122933730448654534",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122726064296198184",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "谢谢你们呀你们最好了！虽然看到了公猪还是母狗我也不知道，但是谢谢你们呀我，我评论回不过来了嘿嘿好开心呀 https://t.co/BlCtkKe0gn"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1728,
+        "media_key": "3_2122726019622715392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXVwEXMXQAAfYWW.jpg",
+        "width": 1296
+      },
+      {
+        "duration_ms": 3993,
+        "height": 1280,
+        "media_key": "13_2122726036408287232",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122726036408287232/img/A3K8Voqi-0OqIlDk.jpg",
+        "public_metrics": {
+          "view_count": 4536
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122726036408287232/vid/avc1/320x568/lNZYBQ46685Dpd-M.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122726036408287232/vid/avc1/480x852/RqbhyRqIrCGIGE7c.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122726036408287232/vid/avc1/720x1280/93OjRyfEMS0B6p7d.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122726036408287232/pl/EeUyonOHTVSsXivg.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "places": [
+      {
+        "country": "Taiwan",
+        "country_code": "TW",
+        "full_name": "Taiwan",
+        "geo": {
+          "bbox": [
+            118.1261605,
+            21.754958,
+            124.579142,
+            26.460533
+          ],
+          "properties": {},
+          "type": "Feature"
+        },
+        "id": "204a435ce97d5de4",
+        "name": "Taiwan",
+        "place_type": "country"
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1569279849126297602",
+        "conversation_id": "2122933730448654534",
+        "created_at": "2026-11-18T06:03:38.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T07:03:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122933730448654534"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/shkuiiiiii/sta…",
+              "end": 75,
+              "expanded_url": "https://twitter.com/shkuiiiiii/status/2122726064296198184",
+              "start": 52,
+              "url": "https://t.co/BlCtkKe0gn"
+            }
+          ]
+        },
+        "geo": {
+          "place_id": "204a435ce97d5de4"
+        },
+        "id": "2122933730448654534",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122726064296198184",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "谢谢你们呀你们最好了！虽然看到了公猪还是母狗我也不知道，但是谢谢你们呀我，我评论回不过来了嘿嘿好开心呀 https://t.co/BlCtkKe0gn"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122726019622715392",
+            "13_2122726036408287232"
+          ]
+        },
+        "author_id": "1569279849126297602",
+        "conversation_id": "2122726064296198184",
+        "created_at": "2026-11-17T16:18:26.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T17:18:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122726064296198184"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AlAIh5ZWFX",
+              "end": 36,
+              "expanded_url": "https://x.com/shkuiiiiii/status/2122726064296198184/video/1",
+              "media_key": "3_2122726019622715392",
+              "start": 13,
+              "url": "https://t.co/AlAIh5ZWFX"
+            },
+            {
+              "display_url": "pic.x.com/AlAIh5ZWFX",
+              "end": 36,
+              "expanded_url": "https://x.com/shkuiiiiii/status/2122726064296198184/video/2",
+              "media_key": "13_2122726036408287232",
+              "start": 13,
+              "url": "https://t.co/AlAIh5ZWFX"
+            }
+          ]
+        },
+        "geo": {
+          "place_id": "204a435ce97d5de4"
+        },
+        "id": "2122726064296198184",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122726019622715392"
+          },
+          {
+            "media_key": "13_2122726036408287232"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 10936,
+          "like_count": 366,
+          "quote_count": 1,
+          "reply_count": 165,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "昨天是我生日，我十八岁了 https://t.co/AlAIh5ZWFX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-12T11:01:11.000Z",
+        "description": "你好 我是小苟  然后贱人死开 我喜歡看碎碎念，喜歡的會回fo…❤️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuureikoinu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuureikoinu",
+                "start": 0,
+                "url": "https://t.co/x3tImtkrnU"
+              }
+            ]
+          }
+        },
+        "id": "1569279849126297602",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122933730448654534",
+        "name": "ヒガンバナ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1569279849126297602/1784762450",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077672933875703808/mSc_uFvl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 914,
+          "following_count": 86,
+          "like_count": 13726,
+          "listed_count": 3,
+          "media_count": 337,
+          "tweet_count": 2529
+        },
+        "url": "https://t.co/x3tImtkrnU",
+        "username": "shkuiiiiii",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

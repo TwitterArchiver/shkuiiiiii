@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1569279849126297602",
+    "conversation_id": "2127388619954610582",
+    "created_at": "2026-12-01T03:43:22.000Z",
+    "display_text_range": [
+      14,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T04:43:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127609473183441235"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1948550509801127936",
+          "start": 0,
+          "username": "JangHeya8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127609473183441235",
+    "in_reply_to_user_id": "1948550509801127936",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127584548955238425",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@JangHeya8964 对人我会有不同人格的😈😈这些都是在骂以前欺负我的人……🤧"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1569279849126297602",
+        "conversation_id": "2127388619954610582",
+        "created_at": "2026-12-01T03:43:22.000Z",
+        "display_text_range": [
+          14,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T04:43:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127609473183441235"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1948550509801127936",
+              "start": 0,
+              "username": "JangHeya8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127609473183441235",
+        "in_reply_to_user_id": "1948550509801127936",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127584548955238425",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JangHeya8964 对人我会有不同人格的😈😈这些都是在骂以前欺负我的人……🤧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948550509801127936",
+        "conversation_id": "2127388619954610582",
+        "created_at": "2026-12-01T02:04:19.000Z",
+        "display_text_range": [
+          12,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T03:04:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127584548955238425"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1569279849126297602",
+              "start": 0,
+              "username": "shkuiiiiii"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127584548955238425",
+        "in_reply_to_user_id": "1569279849126297602",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127388619954610582",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@shkuiiiiii 我记得小苟以前很温油的。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-12T11:01:11.000Z",
+        "description": "你好 我是苟子  最近贱人咋这么多？😂😂",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuureikoinu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuureikoinu",
+                "start": 0,
+                "url": "https://t.co/x3tImtkrnU"
+              }
+            ]
+          }
+        },
+        "id": "1569279849126297602",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127609473183441235",
+        "name": "ヒガンバナ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1569279849126297602/1784762450",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077672933875703808/mSc_uFvl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 973,
+          "following_count": 87,
+          "like_count": 13892,
+          "listed_count": 3,
+          "media_count": 344,
+          "tweet_count": 2569
+        },
+        "url": "https://t.co/x3tImtkrnU",
+        "username": "shkuiiiiii",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-25T01:07:08.000Z",
+        "description": "一种相思花自飘零水自流",
+        "id": "1948550509801127936",
+        "is_identity_verified": false,
+        "location": "我还有好多话想说",
+        "most_recent_tweet_id": "2127595337561092177",
+        "name": "葱之蹄",
+        "pinned_tweet_id": "2123090412034502659",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1948550509801127936/1785764445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1984834476346601472/7FgK4s-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 612,
+          "following_count": 260,
+          "like_count": 18610,
+          "listed_count": 2,
+          "media_count": 445,
+          "tweet_count": 4797
+        },
+        "url": "",
+        "username": "JangHeya8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
